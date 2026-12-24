@@ -6,3 +6,9 @@ dist/
 .astro/
 .generated-content/
 public/
+
+# Private writing materials
+refs/
+drafts/
+.agents/
+.env*

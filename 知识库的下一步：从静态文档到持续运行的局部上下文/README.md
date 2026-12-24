@@ -418,7 +418,7 @@ AI 替代的不是“整个公司”，而是一个个文件夹里的稳定局�
 
 我们现在在做的 `context-repo`，其实就是这个方向的一个低配版本。
 
-详见：[One Folder, One Context](./refs/One%20Folder%20One%20Context.md)
+我们把这个约定叫作「One Folder, One Context」。每个需求有一个文件夹，参与这个需求的人都在里面工作。
 
 结构大概是：
 
